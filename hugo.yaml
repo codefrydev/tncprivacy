@@ -38,7 +38,7 @@ params:
   mainSections: ["privacy", "term"]
   author: Codeferydev
   # author: ["Me", "You"] # multiple authors
-  images: ["<link or path of image for opengraph, twitter-cards>"]
+  images: ["https://codefrydev.in/Updates/android-chrome-512x512.png"]
   DateFormat: "January 2, 2006"
   defaultTheme: auto # dark, light
   disableThemeToggle: false
