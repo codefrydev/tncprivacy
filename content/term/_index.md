@@ -18,7 +18,7 @@ The present repository disseminates the **comprehensive juridical and community 
 | --- | --- |
 | [General Terms and Conditions of Use](/term/general/) | Master juridical instrument — Articles 1–59, Schedules A–J |
 | [General Privacy Policy](/privacy/general/) | GDPR, CCPA, India DPDP, analytics, AI, breach notification |
-| [Cookie Policy](/privacy/cookies/) | Cookies, local storage, GA, Clarity |
+| [Cookie Policy](/privacy/cookies/) | Cookies, local storage, GA, Clarity, advertising |
 | [Subprocessor List](/privacy/subprocessors/) | Third-party data processors |
 | [Community Code of Conduct Instrument](/term/code-of-conduct/) | Prescriptive community conduct and decorum standards |
 | [Security and Responsible Disclosure Policy](/term/security-disclosure/) | Prescribed vulnerability disclosure procedures |

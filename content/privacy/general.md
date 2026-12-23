@@ -1,8 +1,8 @@
 ---
 author: ["CodeFryDev", "Prashantunity", "Abhijeetunreal"]
 title: "General Privacy Policy"
-date: "2026-05-24"
-description: "Privacy policy instrument governing the processing of personal data processing across the CodeFryDev ecosystem, including Google Analytics and Microsoft Clarity."
+date: "2026-12-23"
+description: "Privacy policy instrument governing the processing of personal data across the CodeFryDev ecosystem, including Google Analytics, Microsoft Clarity, and Google AdSense."
 tags: ["CFD", "CodeFryDev", "Privacy", "General"]
 ---
 
@@ -16,6 +16,8 @@ This Policy applies **uniformly across all web-based Digital Properties** enumer
 
 Should the User withhold assent to any provision of this Policy—including the collection of analytics data via Google Analytics and Microsoft Clarity, cross-product session correlation, or international data transfers—the User is under an **immediate obligation to cease** all use of CodeFryDev Digital Properties: terminate browser sessions, uninstall any Application, and refrain from subsequent access. **Continued utilisation shall constitute conclusive acceptance** of this Policy to the extent mandated by applicable law.
 
+**Declining cookies is not dissent for this purpose.** A User who presses **Decline** on the cookie banner, or who employs the controls described in the [Cookie Policy](/privacy/cookies/#managing-cookie-preferences), may continue to use the Digital Properties.
+
 ---
 
 ## 1. Scope, Applicability, and Data Controller Designation
@@ -25,9 +27,9 @@ Should the User withhold assent to any provision of this Policy—including the 
 **Grievance Officer (India):** [codefrydev@gmail.com](mailto:codefrydev@gmail.com) — subject **"Grievance – Privacy"**  
 **Governing Terms:** [General Terms](/term/general/)
 
-The Service Provider acts as data controller for Personal Data processed through its proprietary Digital Properties. Third-party analytics providers function as **data processors** (subprocessors) pursuant to contractual arrangements.
+The Service Provider acts as data controller for Personal Data processed through its proprietary Digital Properties. Third-party analytics providers function as **data processors** (subprocessors) pursuant to contractual arrangements. In respect of advertising, **Google acts as an independent controller**: it determines for itself how the data it receives through Google AdSense is used, in accordance with its own terms and policies.
 
-The Service Provider **does not sell** Personal Data. The Service Provider **does not share** Personal Data for cross-context behavioural advertising as defined under California law, unless expressly disclosed and consented to in the future.
+The Service Provider **does not sell** Personal Data for money. Digital Properties that carry advertisements **disclose online identifiers and browsing activity to Google**, which certain laws, including the law of California, may regard as "sharing" for cross-context behavioural advertising. Section 2.5 and the [Cookie Policy](/privacy/cookies/#advertising-cookies) explain where this occurs and how the User may prevent it.
 
 ---
 
@@ -67,7 +69,21 @@ Through **Microsoft Clarity** (Project ID: **`mxr4hxioh4`**), the Service Provid
 
 Through **Google Analytics** (Measurement ID: **`G-VM01Q3R43D`**), the Service Provider collects statistical usage data. See [Google's Privacy Policy](https://policies.google.com/privacy).
 
-### 2.5 Categories of Information Not Intentionally Collected
+### 2.5 Advertising (Google AdSense)
+
+Certain Digital Properties display advertisements supplied by **Google AdSense** (Publisher ID: **`ca-pub-7757666112779873`**): the [CodeFryDev Blog](https://codefrydev.in/blog/), the [Updates](https://codefrydev.in/Updates/) and [Reinforcement](https://codefrydev.in/Reinforcement/) sites, and [Chain Reaction](https://codefrydev.in/ChainReaction/). Where a page carries advertisements, the User's browser communicates directly with Google, which may receive:
+
+- the Internet Protocol (IP) address, and the general location derived from it;
+- the address of the page being viewed;
+- browser and device particulars;
+- advertising cookies and analogous identifiers;
+- views of, and interactions with, advertisements.
+
+Third-party vendors, including Google, use cookies to select advertisements having regard to the User's earlier visits to this website and to other websites. **The User may opt out of personalised advertising** in [Google Ads Settings](https://adssettings.google.com), or at [aboutads.info](https://www.aboutads.info/choices/). The [Cookie Policy](/privacy/cookies/#advertising-cookies) sets out the cookies concerned, the effect of the cookie banner, and the position of Users in the EEA, the United Kingdom, and Switzerland.
+
+The Service Provider does not furnish Google with names, electronic mail addresses, files, or content entered into tools for advertising purposes.
+
+### 2.6 Categories of Information Not Intentionally Collected
 
 The Service Provider does not intentionally collect government identification numbers, payment card numbers, or health records through general-purpose tools. **The User must refrain from submitting such data** into browser-based utilities.
 
@@ -85,6 +101,7 @@ Google Analytics and Microsoft Clarity are deployed at the **platform level**. U
 | --- | --- | --- |
 | Service delivery | Operating tools, authentication | Contract performance |
 | Analytics & improvement | GA, Clarity, A/B tests | Legitimate interest / consent |
+| Advertising | Displaying, limiting, and measuring advertisements that help to fund free services | Consent where required by law; otherwise legitimate interest |
 | Security | Abuse detection, vulnerability response | Legitimate interest / legal obligation |
 | Communication | Support, security notices | Contract / legitimate interest |
 | Legal compliance | Lawful requests, grievances | Legal obligation |
@@ -94,15 +111,15 @@ Google Analytics and Microsoft Clarity are deployed at the **platform level**. U
 
 ## 5. Cookies, Local Storage, and Analogous Technologies
 
-Particulars appear in the [Cookie Policy](/privacy/cookies/). The Service Provider employs strictly necessary, analytics, and functional storage mechanisms.
+Particulars appear in the [Cookie Policy](/privacy/cookies/). The Service Provider employs strictly necessary, analytics, functional, and advertising storage mechanisms.
 
-**Do Not Track / Global Privacy Control:** Where legally mandated and technically feasible, the Service Provider honours browser signals opting out of non-essential tracking.
+**Do Not Track / Global Privacy Control:** The Digital Properties do not presently respond to these browser signals automatically. The [Cookie Policy](/privacy/cookies/#managing-cookie-preferences) describes the controls that are effective.
 
 ---
 
 ## 6. Disclosure, Sharing, and Subprocessor Arrangements
 
-The Service Provider does not sell Personal Data. Subprocessors include:
+The Service Provider does not sell Personal Data for money. Subprocessors include:
 
 | Subprocessor | Service | Privacy |
 | --- | --- | --- |
@@ -110,6 +127,12 @@ The Service Provider does not sell Personal Data. Subprocessors include:
 | Microsoft Corporation | Microsoft Clarity | [privacy.microsoft.com](https://privacy.microsoft.com) |
 | GitHub / GitLab (if used) | Source hosting | Platform privacy policies |
 | Hosting & CDN providers | Infrastructure | As applicable |
+
+The following recipient acts as an **independent controller** and not as a subprocessor:
+
+| Recipient | Service | Privacy |
+| --- | --- | --- |
+| Google | Google AdSense (advertising) | [How Google uses information from partner sites](https://policies.google.com/technologies/partner-sites) |
 
 Disclosure also occurs where mandated by law, to protect rights and safety, or during merger or acquisition subject to appropriate safeguards.
 
@@ -127,6 +150,7 @@ Personal Data may be processed in **India** and other jurisdictions where the Se
 | --- | --- |
 | Analytics | Vendor defaults or shorter where configured |
 | Session recordings | Limited UX review period |
+| Advertising cookies | Determined by Google — see the [Cookie Policy](/privacy/cookies/#principal-advertising-cookies) |
 | Accounts | While active + reasonable period after |
 | Support tickets | As needed for resolution and compliance |
 | Aggregated statistics | Indefinitely in anonymised form |
@@ -160,9 +184,13 @@ Indian data principals may exercise rights of access, correction, erasure, and g
 
 Lawful bases encompass consent, contract, legitimate interests, and legal obligation. The User may lodge complaints with the local Data Protection Authority. International transfers rely upon appropriate safeguards.
 
+Personalised advertisements are shown to Users in the EEA, the United Kingdom, and Switzerland only upon consent given through a consent message certified by Google. Such consent may be withdrawn at any time.
+
 ### 10.3 California — CCPA / CPRA
 
-California residents may request disclosure of categories collected, deletion, and correction. **The Service Provider does not sell or share Personal Data for cross-context behavioural advertising.** Non-discrimination applies to the exercise of privacy rights.
+California residents may request disclosure of categories collected, deletion, and correction. The Service Provider does not sell Personal Data for money. **Personalised advertising supplied through Google AdSense may constitute "sharing"** of personal information as California law defines that term. The categories concerned are online identifiers, Internet activity, and general location.
+
+**To opt out of such sharing,** a California resident may press **Decline** on the cookie banner where it is displayed, or switch off personalised advertising in [Google Ads Settings](https://adssettings.google.com), which is effective on every Digital Property. Non-discrimination applies to the exercise of privacy rights.
 
 ### 10.4 Other Jurisdictions
 
@@ -222,7 +250,7 @@ GitHub/GitLab activity (clones, stars, pull requests) is logged by those platfor
 
 ## Effective Date and Temporal Applicability
 
-This General Privacy Policy is effective as of **24 May 2026**.
+This General Privacy Policy is effective as of **23 December 2026**. It supersedes the version of 24 May 2026 and adds the disclosures concerning advertising.
 
 * * *
 
