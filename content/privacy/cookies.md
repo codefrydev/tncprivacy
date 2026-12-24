@@ -1,7 +1,7 @@
 ---
 author: ["CodeFryDev", "Prashantunity", "Abhijeetunreal"]
 title: "Cookie Policy"
-date: "2026-12-23"
+date: "2026-12-24"
 description: "Employment of cookies and analogous persistence technologies across the CodeFryDev ecosystem, including advertising cookies set by Google AdSense."
 tags: ["CFD", "CodeFryDev", "Privacy", "Cookies", "Advertising"]
 ---
@@ -54,7 +54,7 @@ Advertisements help to fund Digital Properties that are offered without charge. 
 
 ### Where Advertisements Appear
 
-- the [CodeFryDev Blog](https://codefrydev.in/blog/), on articles and on the index of articles;
+- the CodeFryDev Blog in [English](https://codefrydev.in/blog/) and [Hindi](https://codefrydev.in/hi/blog/), on articles and on the index of articles;
 - the [Updates](https://codefrydev.in/Updates/) and [Reinforcement](https://codefrydev.in/Reinforcement/) sites;
 - [Chain Reaction](https://codefrydev.in/ChainReaction/), between matches, and where a player elects to watch an advertisement in exchange for a reward.
 
@@ -113,4 +113,4 @@ Analytics cookie lifetimes conform to vendor defaults (Google, Microsoft) or sho
 
 [codefrydev@gmail.com](mailto:codefrydev@gmail.com) — subject **"Cookie Inquiry"**
 
-*Effective: 23 December 2026. This version supersedes that of 24 May 2026 and adds the disclosures concerning advertising.*
+*Effective: 24 December 2026. This version supersedes that of 23 December 2026, which added the disclosures concerning advertising, and extends them to the Hindi edition of the CodeFryDev Blog.*

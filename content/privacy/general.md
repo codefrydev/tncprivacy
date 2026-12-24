@@ -1,7 +1,7 @@
 ---
 author: ["CodeFryDev", "Prashantunity", "Abhijeetunreal"]
 title: "General Privacy Policy"
-date: "2026-12-23"
+date: "2026-12-24"
 description: "Privacy policy instrument governing the processing of personal data across the CodeFryDev ecosystem, including Google Analytics, Microsoft Clarity, and Google AdSense."
 tags: ["CFD", "CodeFryDev", "Privacy", "General"]
 ---
@@ -71,7 +71,7 @@ Through **Google Analytics** (Measurement ID: **`G-VM01Q3R43D`**), the Service P
 
 ### 2.5 Advertising (Google AdSense)
 
-Certain Digital Properties display advertisements supplied by **Google AdSense** (Publisher ID: **`ca-pub-7757666112779873`**): the [CodeFryDev Blog](https://codefrydev.in/blog/), the [Updates](https://codefrydev.in/Updates/) and [Reinforcement](https://codefrydev.in/Reinforcement/) sites, and [Chain Reaction](https://codefrydev.in/ChainReaction/). Where a page carries advertisements, the User's browser communicates directly with Google, which may receive:
+Certain Digital Properties display advertisements supplied by **Google AdSense** (Publisher ID: **`ca-pub-7757666112779873`**): the CodeFryDev Blog in [English](https://codefrydev.in/blog/) and [Hindi](https://codefrydev.in/hi/blog/), the [Updates](https://codefrydev.in/Updates/) and [Reinforcement](https://codefrydev.in/Reinforcement/) sites, and [Chain Reaction](https://codefrydev.in/ChainReaction/). Where a page carries advertisements, the User's browser communicates directly with Google, which may receive:
 
 - the Internet Protocol (IP) address, and the general location derived from it;
 - the address of the page being viewed;
@@ -250,7 +250,7 @@ GitHub/GitLab activity (clones, stars, pull requests) is logged by those platfor
 
 ## Effective Date and Temporal Applicability
 
-This General Privacy Policy is effective as of **23 December 2026**. It supersedes the version of 24 May 2026 and adds the disclosures concerning advertising.
+This General Privacy Policy is effective as of **24 December 2026**. It supersedes the version of 23 December 2026, which added the disclosures concerning advertising, and extends them to the Hindi edition of the CodeFryDev Blog.
 
 * * *
 
