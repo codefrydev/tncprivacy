@@ -1,7 +1,7 @@
 ---
 author: ["CodeFryDev", "Prashantunity", "Abhijeetunreal"]
 title: "Privacy Policy"
-date: "2026-12-23"
+date: "2026-12-24"
 description: "Privacy policy instruments governing CodeFryDev websites, applications, analytics, advertising, and open source projects."
 tags: ["CFD", "CodeFryDev", "Privacy"]
 ---
@@ -43,11 +43,11 @@ Privacy instruments governing the **CodeFryDev Ecosystem** ([codefrydev.in](http
 
 - **Google Analytics** `G-VM01Q3R43D` and **Microsoft Clarity** `mxr4hxioh4` deployed across web-based products
 - **Cross-product** session correlation within the Ecosystem
-- **Google AdSense** `ca-pub-7757666112779873` shows advertisements on the blog, the Updates and Reinforcement sites, and in Chain Reaction ([details and opt-out](/privacy/cookies/#advertising-cookies))
+- **Google AdSense** `ca-pub-7757666112779873` shows advertisements on the blog, in the Shorts section, on the Updates and Reinforcement sites, and in Chain Reaction ([details and opt-out](/privacy/cookies/#advertising-cookies))
 - The Service Provider **does not sell** Personal Data for money. Personalised advertising discloses identifiers to Google, which some laws regard as "sharing"
 - **Grievance Officer:** codefrydev@gmail.com
 - **Data subject rights requests:** codefrydev@gmail.com — subject "Privacy Rights Request"
 
 ---
 
-*Last substantively revised: 23 December 2026*
+*Last substantively revised: 24 December 2026*

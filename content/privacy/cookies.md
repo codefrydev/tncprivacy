@@ -28,15 +28,21 @@ Cookies constitute small text files persisted upon the User's device. **Local st
 | **Analytics** | Usage measurement, product improvement | Google Analytics (`G-VM01Q3R43D`) | Yes — browser settings, Google opt-out |
 | **Performance / UX** | Session replay, heatmap analysis | Microsoft Clarity (`mxr4hxioh4`) | Yes — browser settings |
 | **Advertising** | Selection, limitation, and measurement of advertisements | Google AdSense (`ca-pub-7757666112779873`) | Yes — see [Advertising Cookies](#advertising-cookies) |
-| **Functional** | Retention of user preferences | Tool settings, interface state | Often permissible |
+| **Functional** | Retention of user preferences | Tool settings, interface state, saved shorts | Often permissible |
+
+### Shorts
+
+In the [Shorts](https://codefrydev.in/shorts/) section, the shorts that the User saves are retained in the User's browser. What the User reads, skips, saves, shares, or opens there also determines which short is shown next. That calculation is performed within the browser, and its scores are not transmitted to the Service Provider. They are not retained after the tab is closed, unless the User switches on **Remember for next time**, and the User may erase them at any time by pressing **Start again**. Both controls are found under **Why this one?**
+
+Where the User has accepted analytics, the viewing of shorts is measured in the same manner as other use of the site.
 
 ---
 
 ## The Cookie Banner
 
-The main pages and the blog of [codefrydev.in](https://codefrydev.in/) display a banner with two choices.
+The main pages, the blog, and the Shorts section of [codefrydev.in](https://codefrydev.in/) display a banner with two choices.
 
-| The User's answer | Analytics (Google Analytics, Microsoft Clarity) | Advertisements on the blog |
+| The User's answer | Analytics (Google Analytics, Microsoft Clarity) | Advertisements on the blog and in Shorts |
 | --- | --- | --- |
 | **Accept** | Loaded | May be personalised |
 | **Decline** | Not loaded | Not personalised |
@@ -55,6 +61,7 @@ Advertisements help to fund Digital Properties that are offered without charge. 
 ### Where Advertisements Appear
 
 - the CodeFryDev Blog in [English](https://codefrydev.in/blog/) and [Hindi](https://codefrydev.in/hi/blog/), on articles and on the index of articles;
+- the [Shorts](https://codefrydev.in/shorts/) section, above, between, and after the shorts;
 - the [Updates](https://codefrydev.in/Updates/) and [Reinforcement](https://codefrydev.in/Reinforcement/) sites;
 - [Chain Reaction](https://codefrydev.in/ChainReaction/), between matches, and where a player elects to watch an advertisement in exchange for a reward.
 
@@ -113,4 +120,4 @@ Analytics cookie lifetimes conform to vendor defaults (Google, Microsoft) or sho
 
 [codefrydev@gmail.com](mailto:codefrydev@gmail.com) — subject **"Cookie Inquiry"**
 
-*Effective: 24 December 2026. This version supersedes that of 23 December 2026, which added the disclosures concerning advertising, and extends them to the Hindi edition of the CodeFryDev Blog.*
+*Effective: 24 December 2026. This version supersedes that of 23 December 2026, which added the disclosures concerning advertising, and extends them to the Hindi edition of the CodeFryDev Blog and to the Shorts section.*

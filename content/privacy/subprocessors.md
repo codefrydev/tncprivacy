@@ -1,7 +1,7 @@
 ---
 author: ["CodeFryDev", "Prashantunity", "Abhijeetunreal"]
 title: "Subprocessor List"
-date: "2026-12-23"
+date: "2026-12-24"
 description: "Third-party subprocessors and advertising partners that receive personal data from CodeFryDev Digital Properties."
 tags: ["CFD", "CodeFryDev", "Privacy", "Subprocessors"]
 ---
@@ -33,7 +33,7 @@ The following recipient is **not a subprocessor**. It acts as an independent con
 
 | Recipient | Service | Data Received | Location | Privacy Policy |
 | --- | --- | --- | --- | --- |
-| **Google** | Google AdSense, on the blog, the Updates and Reinforcement sites, and Chain Reaction | IP address, page address, device information, advertising cookies, interactions with advertisements | USA / global | [Partner sites](https://policies.google.com/technologies/partner-sites) |
+| **Google** | Google AdSense, on the blog, the Shorts section, the Updates and Reinforcement sites, and Chain Reaction | IP address, page address, device information, advertising cookies, interactions with advertisements | USA / global | [Partner sites](https://policies.google.com/technologies/partner-sites) |
 
 The [Cookie Policy](/privacy/cookies/#advertising-cookies) explains how to opt out of personalised advertising.
 
@@ -49,4 +49,4 @@ Where a User objects to processing by a designated subprocessor, the User may em
 
 Material additions of subprocessors shall be noted herein. See [General Privacy Policy](/privacy/general/).
 
-*Effective: 23 December 2026*
+*Effective: 24 December 2026*
