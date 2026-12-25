@@ -2,10 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://codefrydev.in/tncprivacy/privacy/cookies/</loc>
-    <lastmod>2026-12-24T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>https://codefrydev.in/tncprivacy/privacy/general/</loc>
+    <lastmod>2026-12-25T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://codefrydev.in/tncprivacy/term/general/</loc>
+    <lastmod>2026-12-25T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://codefrydev.in/tncprivacy/privacy/cookies/</loc>
     <lastmod>2026-12-24T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://codefrydev.in/tncprivacy/privacy/</loc>
@@ -147,9 +150,6 @@
     <lastmod>2026-05-24T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://codefrydev.in/tncprivacy/term/games/games-hub/</loc>
-    <lastmod>2026-05-24T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://codefrydev.in/tncprivacy/term/general/</loc>
     <lastmod>2026-05-24T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://codefrydev.in/tncprivacy/term/hardware/</loc>
