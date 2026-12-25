@@ -30,6 +30,26 @@ menu:
       name: Archive
       url: /archives
       weight: 12
+# Pages that only list a keyword stay out of Google, and out of the list we send to it. There are hundreds of them, and
+# Google spent its time on those instead of on the articles.
+cascade:
+  - target:
+      kind: term
+    params:
+      robotsNoIndex: true
+    sitemap:
+      disable: true
+  - target:
+      kind: taxonomy
+    params:
+      robotsNoIndex: true
+    sitemap:
+      disable: true
+
+outputs:
+  taxonomy: ["HTML"]
+  term: ["HTML"]
+
 params:
   env: production # to enable google analytics, opengraph, twitter-cards and schema.
   title: codefrydev
