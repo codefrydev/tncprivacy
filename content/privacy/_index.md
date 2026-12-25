@@ -50,4 +50,4 @@ Privacy instruments governing the **CodeFryDev Ecosystem** ([codefrydev.in](http
 
 ---
 
-*Last substantively revised: 24 December 2026*
+*Last substantively revised: 25 December 2026*

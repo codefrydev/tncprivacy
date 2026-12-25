@@ -1,7 +1,7 @@
 ---
 author: ["CodeFryDev", "Prashantunity", "Abhijeetunreal"]
 title: "General Privacy Policy"
-date: "2026-12-24"
+date: "2026-12-25"
 description: "Privacy policy instrument governing the processing of personal data across the CodeFryDev ecosystem, including Google Analytics, Microsoft Clarity, and Google AdSense."
 tags: ["CFD", "CodeFryDev", "Privacy", "General"]
 ---
@@ -148,7 +148,8 @@ Personal Data may be processed in **India** and other jurisdictions where the Se
 
 | Data type | Retention |
 | --- | --- |
-| Analytics | Vendor defaults or shorter where configured |
+| Google Analytics, data linked to a cookie or a similar identifier | Fourteen (14) months. For data linked to a visitor, the period begins anew with each visit |
+| Microsoft Clarity, usage data | Vendor defaults or shorter where configured |
 | Session recordings | Limited UX review period |
 | Advertising cookies | Determined by Google — see the [Cookie Policy](/privacy/cookies/#principal-advertising-cookies) |
 | Accounts | While active + reasonable period after |
@@ -250,7 +251,7 @@ GitHub/GitLab activity (clones, stars, pull requests) is logged by those platfor
 
 ## Effective Date and Temporal Applicability
 
-This General Privacy Policy is effective as of **24 December 2026**. It supersedes the version of 23 December 2026, which added the disclosures concerning advertising, and extends them to the Hindi edition of the CodeFryDev Blog and to the Shorts section.
+This General Privacy Policy is effective as of **25 December 2026**. It supersedes the version of 24 December 2026 and states the period for which Google Analytics data is retained: fourteen months, in place of the vendor default of two.
 
 * * *
 

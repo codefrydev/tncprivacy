@@ -67,4 +67,4 @@ The majority of tools and games are disseminated under the **MIT Licence** as op
 
 ---
 
-*Aggregate corpus: 85+ product Terms instruments plus master policy documents · Last revised: 24 May 2026*
+*Aggregate corpus: 85+ product Terms instruments plus master policy documents · Last revised: 25 December 2026*

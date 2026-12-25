@@ -1,7 +1,7 @@
 ---
 author: ["CodeFryDev", "Prashantunity", "Abhijeetunreal"]
 title: "General Terms and Conditions of Use"
-date: "2026-05-24"
+date: "2026-12-25"
 description: "Master Terms and Conditions governing all CodeFryDev digital properties, services, applications, and software."
 tags: ["CFD", "CodeFryDev", "Terms", "General"]
 ---
@@ -1036,7 +1036,7 @@ Parties shall execute further documents reasonably required to give effect to th
 
 ### 42.1 Effective Date
 
-These Terms are effective **24 May 2026**.
+These Terms are effective **25 December 2026**. They supersede the version of 24 May 2026, from which they differ only in Article 43.7, on the retention of analytics data.
 
 ### 42.2 Version
 
@@ -1246,7 +1246,7 @@ Further detail regarding cookie categories and retention is provided in the [Pri
 
 ### 43.7 Data Minimisation and Retention
 
-The Service Provider configures Analytics Services to collect data proportionate to stated purposes and retains analytics datasets according to vendor default retention periods or shorter internal retention schedules where configurable. Aggregated statistics may be retained indefinitely for historical trend analysis.
+The Service Provider configures Analytics Services to collect data proportionate to stated purposes and retains analytics datasets for the periods set out in the [Privacy Policy](/privacy/general/#8-data-retention-and-erasure-schedules). Aggregated statistics may be retained indefinitely for historical trend analysis.
 
 Individual Session Recordings are accessed only by authorised personnel with a legitimate need and are not published publicly unless anonymised beyond reasonable re-identification risk.
 
