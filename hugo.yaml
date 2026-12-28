@@ -20,15 +20,15 @@ menu:
       weight: 10
     - identifier: privacy
       name: Privacy
-      url: /privacy
+      url: /privacy/
       weight: 11
     - identifier: term
       name: Terms
-      url: /term
+      url: /term/
       weight: 11
     - identifier: archive
       name: Archive
-      url: /archives
+      url: /archives/
       weight: 12
 # Pages that only list a keyword stay out of Google, and out of the list we send to it. There are hundreds of them, and
 # Google spent its time on those instead of on the articles.
@@ -56,9 +56,9 @@ params:
   description: "Authoritative juridical and privacy policy corpus governing the CodeFryDev Ecosystem — master Terms, Privacy instruments, and product-specific policy documents."
   keywords: [Privacy, Term, Conditions, CodeFryDev, CFD,Privacy, TnC]
   mainSections: ["privacy", "term"]
-  author: Codeferydev
+  author: CodeFryDev
   # author: ["Me", "You"] # multiple authors
-  images: ["https://codefrydev.in/Updates/android-chrome-512x512.png"]
+  images: ["https://codefrydev.in/images/logo-512.png"]
   DateFormat: "January 2, 2006"
   defaultTheme: auto # dark, light
   disableThemeToggle: false
